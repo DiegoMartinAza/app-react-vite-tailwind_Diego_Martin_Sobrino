@@ -14,12 +14,12 @@ const tallas = {
     xl: "text-xl px-6 py-3.5"
 };
 
-function MiBoton({children = "Boton JSX", variant = "primary", size = "xs"}) {
+function Boton({children = "Boton JSX", variant = "primary", size = "xs", onClick}) {
     return (
-        <button type="button" className={`hover:text-white focus:ring-4 focus:outline-none font-medium leading-5 rounded-card text-sm px-4 py-2.5 ${variantes[variant]} ${tallas[size]}`}>
+        <button type="button" onClick={onClick}  className={`hover:text-white focus:ring-4 focus:outline-none font-medium leading-5 rounded-card text-sm px-4 py-2.5 ${variantes[variant]} ${tallas[size]}`}>
             {children}
         </button>
     );
 }
 
-export default MiBoton;
+export default Boton;
